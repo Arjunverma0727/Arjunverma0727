@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Arjun 👋
 
-<!--
-**Arjunverma0727/Arjunverma0727** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst with hands-on experience in SQL, Power BI, and Excel — 
+currently building real-world dashboards and solving business problems with data.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on Power BI dashboards and SQL business analysis projects
+- 🌱 Learning Python for data analysis and automation
+- 💼 Background in accounting and financial reporting — brings a business-first 
+  mindset to data work
+- 📫 Reach me: arjunverma0727@gmail.com | [LinkedIn](https://linkedin.com/in/arjunverma06)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools I work with:**  
+SQL · Power BI · DAX · Power Query · Excel · Python (learning)
+
+**Featured Projects:**
+- 📊 Amazon Sales Dashboard — Interactive KPI tracking with Power BI + DAX
+- 🎬 Movie Analytics Dashboard — Trend analysis across ratings, genres, and languages
+- 🪙 Gold Market Dashboard — Price trend analysis using Power Query
