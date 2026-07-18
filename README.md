@@ -1,4 +1,5 @@
-### Hi, I'm Arjun 👋
+##README
+ Hi, I'm Arjun 👋
 
 Aspiring Data Analyst with hands-on experience in SQL, Power BI, and Excel — 
 currently building real-world dashboards and solving business problems with data.
